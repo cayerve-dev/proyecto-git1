@@ -12,7 +12,7 @@ Usamos Git para seguir los cambios, colaborar y documentar el progreso.
 - Git
 - Python
 
-## Qué aprenderás
+## Qué se aprenderá
 - Cómo iniciar un repositorio
 - Cómo hacer commits
 - Cómo ver historial de cambios
